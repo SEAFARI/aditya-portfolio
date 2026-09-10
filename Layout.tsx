@@ -52,7 +52,7 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
       {/* -------------------------------------------------------------------- */}
       {/* 2. Top Navigation Bar                                                */}
       {/* -------------------------------------------------------------------- */}
-      <Navbar cvUrl="#contact" />
+      <Navbar cvUrl="/Aditya_kothari_cv.pdf" />
 
       {/* -------------------------------------------------------------------- */}
       {/* 3. Hero Section with Centerpiece 3D Canvas Clearance                 */}

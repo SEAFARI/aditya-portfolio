@@ -109,7 +109,7 @@ export const HeroText: React.FC<HeroTextProps> = ({ className = '' }) => {
           </h2>
 
           <p className="mt-4 sm:mt-5 text-xs sm:text-sm font-normal text-zinc-400 max-w-xs leading-relaxed tracking-tight md:ml-auto">
-            Published author in ICMLDE &amp; WCCST · Researching explainable deep learning models.
+            Published in ICMLDE &amp; IEEE WcCST · Focusing on explainable deep learning models.
           </p>
         </motion.div>
       </div>
@@ -123,7 +123,7 @@ export const HeroText: React.FC<HeroTextProps> = ({ className = '' }) => {
       >
         <div className="flex flex-col items-center gap-3">
           <span className="font-mono text-[9px] sm:text-[10px] uppercase tracking-[0.35em] text-zinc-400 font-medium">
-            Scroll to decompose structure
+            Scroll to explore
           </span>
           <div className="w-[1px] h-8 bg-gradient-to-b from-zinc-500 to-transparent animate-pulse" />
         </div>

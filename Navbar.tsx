@@ -10,7 +10,7 @@ export interface NavbarProps {
 
 export const Navbar: React.FC<NavbarProps> = ({
   className = '',
-  cvUrl = '#contact', // Fallback or direct link to CV
+  cvUrl = '/Aditya_kothari_cv.pdf',
 }) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);

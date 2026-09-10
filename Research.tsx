@@ -175,7 +175,7 @@ export const Research: React.FC<ResearchProps> = ({ onOpenCertificate }) => {
           <div className="flex items-center justify-between border-b border-white/10 pb-4">
             <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-zinc-400">
               <FlaskConical className="w-4 h-4 text-zinc-300" />
-              <span>Ongoing Research &amp; Works in Progress</span>
+              <span>Ongoing Research</span>
             </div>
           </div>
 
@@ -227,9 +227,20 @@ export const Research: React.FC<ResearchProps> = ({ onOpenCertificate }) => {
           {/* Lab Research Appointment Note */}
           <div className="p-5 sm:p-6 rounded-xl border border-white/10 bg-white/[0.02] flex items-start gap-4 mt-6">
             <div className="w-2 h-2 rounded-full bg-white mt-2 shrink-0 animate-ping" />
-            <p className="text-sm text-zinc-400 leading-relaxed">
-              <strong className="text-white font-semibold">Active Research Appointment:</strong> Research Assistant in Data Science &amp; Machine Learning under Mr. Amit Aylani (Assistant Professor) since July 2025, collaborating internationally to clean, model, and analyze high-dimensional clinical datasets.
-            </p>
+            <div className="text-sm text-zinc-400 leading-relaxed">
+              <span className="text-zinc-400 font-mono text-xs uppercase tracking-wider block mb-1">
+                Research Assistant
+              </span>
+              <p className="text-white font-semibold text-base mb-1">
+                Research Assistant in Machine Learning &amp; Computational Biology
+              </p>
+              <p className="text-zinc-400 italic text-xs font-mono mb-2">
+                Vidyalankar Institute of Technology (VIT) | Under Asst. Prof. Amit Aylani | July 2025 – Present
+              </p>
+              <p className="text-zinc-300 text-sm">
+                Collaborating internationally to engineer deep learning architectures and explainable AI models for the analysis of high-dimensional clinical datasets.
+              </p>
+            </div>
           </div>
         </div>
       </div>

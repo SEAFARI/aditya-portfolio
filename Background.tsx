@@ -81,7 +81,7 @@ export const Background: React.FC = () => {
                 Languages
               </span>
               <p className="text-sm text-zinc-300 leading-relaxed font-mono bg-white/[0.02] p-3 rounded-lg border border-white/5">
-                Python, JavaScript, C, C++, SQL, HTML, CSS
+                Python, C, C++, MATLAB, SQL, JavaScript, HTML, CSS
               </p>
             </div>
 
@@ -90,7 +90,7 @@ export const Background: React.FC = () => {
                 Frameworks &amp; ML
               </span>
               <p className="text-sm text-zinc-300 leading-relaxed font-mono bg-white/[0.02] p-3 rounded-lg border border-white/5">
-                PyTorch, TensorFlow / Keras, Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn, Streamlit, Flask
+                PyTorch, PyTorch Geometric, TensorFlow / Keras, Scikit-learn, RDKit, Pandas, NumPy, Matplotlib, Seaborn
               </p>
             </div>
 
@@ -99,14 +99,9 @@ export const Background: React.FC = () => {
                 Infrastructure &amp; Tools
               </span>
               <p className="text-sm text-zinc-300 leading-relaxed font-mono bg-white/[0.02] p-3 rounded-lg border border-white/5">
-                Git, Docker, VS Code, PyCharm, Google Colab, Linux
+                Docker, Git, Hugging Face, Streamlit, Flask, Linux, VS Code, Google Colab
               </p>
             </div>
-          </div>
-
-          <div className="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-mono text-zinc-500">
-            <span>Modern Systems &amp; Compute Stack</span>
-            <span>Production Verified</span>
           </div>
         </div>
       </div>
