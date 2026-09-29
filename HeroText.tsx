@@ -60,7 +60,7 @@ export const HeroText: React.FC<HeroTextProps> = ({ className = '' }) => {
           to showcase the 3D rotating DNA particle system */}
       <div className="flex-1 flex flex-col md:flex-row items-start md:items-center justify-between gap-12 sm:gap-16 w-full max-w-[1700px] mx-auto">
         
-        {/* Far Left: "COMPUTATIONAL BIOLOGY" */}
+        {/* Far Left: "MACHINE LEARNING" */}
         <motion.div
           initial="hidden"
           animate="visible"
@@ -75,9 +75,9 @@ export const HeroText: React.FC<HeroTextProps> = ({ className = '' }) => {
           </div>
 
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-black tracking-[-0.05em] text-white uppercase leading-[0.88] font-sans">
-            Computational
+            Machine
             <br />
-            Biology
+            Learning
           </h1>
 
           <p className="mt-4 sm:mt-5 text-xs sm:text-sm font-normal text-zinc-400 max-w-xs leading-relaxed tracking-tight">

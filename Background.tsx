@@ -54,7 +54,7 @@ export const Background: React.FC = () => {
               </span>
               <div className="text-right">
                 <span className="font-mono text-2xl font-bold text-white tracking-tight">
-                  9.46
+                  9.48
                 </span>
                 <span className="font-mono text-sm text-zinc-500"> / 10</span>
               </div>
