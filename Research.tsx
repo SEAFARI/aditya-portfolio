@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { ArrowUpRight, Award, FileText, FlaskConical, Sparkles } from 'lucide-react';
+import { ArrowUpRight, Award, Briefcase, FileText, FlaskConical } from 'lucide-react';
 import { CertificateModal } from './CertificateModal';
 
 export interface ResearchProps {
@@ -44,10 +44,10 @@ export const Research: React.FC<ResearchProps> = ({ onOpenCertificate }) => {
       <div className="flex items-baseline justify-between border-b border-white/10 pb-6 mb-12">
         <div>
           <span className="font-mono text-xs uppercase tracking-[0.25em] text-zinc-500 block mb-2">
-            01 / Scholarly Output
+            02 / Experience &amp; Publications
           </span>
           <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-white">
-            Research Publications
+            Experience &amp; Publications
           </h2>
         </div>
         <span className="font-mono text-xs text-zinc-500 tracking-wider">
@@ -55,14 +55,39 @@ export const Research: React.FC<ResearchProps> = ({ onOpenCertificate }) => {
         </span>
       </div>
 
-      <div className="space-y-16">
+      <div className="space-y-14">
         {/* =================================================================== */}
-        {/* Section 1: Published Papers                                         */}
+        {/* Section 1: Experience                                               */}
+        {/* =================================================================== */}
+        <div className="space-y-6">
+          <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-zinc-400">
+            <Briefcase className="w-4 h-4 text-zinc-300" />
+            <span>Work &amp; Research Experience</span>
+          </div>
+
+          <article className="p-6 sm:p-8 rounded-2xl border border-white/10 bg-black/40 backdrop-blur-md hover:border-white/25 transition-all duration-300 flex items-start gap-4">
+            <div className="w-2 h-2 rounded-full bg-white mt-2.5 shrink-0 animate-pulse" />
+            <div className="space-y-2">
+              <h3 className="text-xl sm:text-2xl font-bold text-white leading-snug">
+                Research Assistant - Data Science &amp; Machine Learning
+              </h3>
+              <p className="text-zinc-400 font-mono text-xs">
+                Vidyalankar Institute of Technology (VIT) | Under Asst. Prof. Amit Aylani | Remote · July 2025 – Present
+              </p>
+              <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl pt-1">
+                Curate and preprocess high-dimensional clinical datasets, develop interpretable ML models using explainable AI methods, and collaborate with international researchers to deliver 2 peer-reviewed publications (Elsevier, IEEE).
+              </p>
+            </div>
+          </article>
+        </div>
+
+        {/* =================================================================== */}
+        {/* Section 2: Published Papers                                         */}
         {/* =================================================================== */}
         <div className="space-y-8">
           <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-zinc-400">
             <Award className="w-4 h-4 text-zinc-300" />
-            <span>Peer-Reviewed Conference Proceedings</span>
+            <span>Peer-Reviewed Publications</span>
           </div>
 
           {/* Paper 1: ICMLDE 2025 */}
@@ -71,7 +96,7 @@ export const Research: React.FC<ResearchProps> = ({ onOpenCertificate }) => {
               <div>
                 <div className="flex flex-wrap items-center gap-2 sm:gap-3 mb-2.5">
                   <span className="font-mono text-[11px] uppercase tracking-wider text-zinc-300 bg-white/[0.06] px-2.5 py-1 rounded-full border border-white/10">
-                    ICMLDE 2025 · Nov 2025
+                    ICMLDE 2025 · Elsevier · Nov 2025
                   </span>
                   <span className="text-xs text-zinc-400 font-medium">
                     Lead Author · Lead Oral Presenter
@@ -112,7 +137,7 @@ export const Research: React.FC<ResearchProps> = ({ onOpenCertificate }) => {
             </div>
 
             <p className="text-sm sm:text-base text-zinc-400 leading-relaxed max-w-3xl">
-              Led the end-to-end data cleaning, statistical analysis, and model training for a gallstone-prediction pipeline, keeping the model's clinical reasoning transparent and explainable through SHAP/XAI interpretability tools.
+              Led data cleaning, statistical feature analysis, and XGBoost model training (85.9% accuracy), applying SHAP and LIME explainability frameworks for global and local model interpretability.
             </p>
           </article>
 
@@ -122,7 +147,7 @@ export const Research: React.FC<ResearchProps> = ({ onOpenCertificate }) => {
               <div>
                 <div className="flex flex-wrap items-center gap-2 sm:gap-3 mb-2.5">
                   <span className="font-mono text-[11px] uppercase tracking-wider text-zinc-300 bg-white/[0.06] px-2.5 py-1 rounded-full border border-white/10">
-                    WCCST 2026 · Mar 2026
+                    WCCST 2026 · IEEE Xplore · Mar 2026
                   </span>
                   <span className="text-xs text-zinc-400 font-medium">
                     Co-Author · Lead Oral Presenter
@@ -163,83 +188,49 @@ export const Research: React.FC<ResearchProps> = ({ onOpenCertificate }) => {
             </div>
 
             <p className="text-sm sm:text-base text-zinc-400 leading-relaxed max-w-3xl">
-              Conducted comprehensive comparative analysis of existing cardiovascular-detection benchmarks and structured the team's hybrid deep learning findings into publication-grade technical documentation.
+              Contributed to hybrid deep learning model training and optimization, conducted comparative benchmark analysis, and structured empirical results into the published IEEE Xplore manuscript.
             </p>
           </article>
         </div>
 
         {/* =================================================================== */}
-        {/* Section 2: Ongoing Research (Works in Progress)                     */}
+        {/* Section 3: Ongoing & Submitted Manuscripts (Compact)                */}
         {/* =================================================================== */}
-        <div className="space-y-6 pt-4">
-          <div className="flex items-center justify-between border-b border-white/10 pb-4">
-            <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-zinc-400">
-              <FlaskConical className="w-4 h-4 text-zinc-300" />
-              <span>Ongoing Research</span>
-            </div>
+        <div className="pt-2">
+          <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-zinc-500 mb-4">
+            <FlaskConical className="w-3.5 h-3.5 text-zinc-400" />
+            <span>Additional Manuscripts</span>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {/* Entry 1: Parkinson's Disease */}
-            <div className="p-6 sm:p-7 rounded-xl border border-white/10 bg-black/40 backdrop-blur-md hover:border-white/20 transition-all flex flex-col justify-between">
-              <div>
-                <div className="flex items-center justify-end gap-2 mb-3">
-                  <span className="flex items-center gap-1.5 font-mono text-[11px] text-zinc-400">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                    In Progress
-                  </span>
-                </div>
-                <div className="mb-2">
-                  <h4 className="text-lg font-bold text-white leading-snug">
-                    Deep Learning for Parkinson's Disease Diagnosis
-                  </h4>
-                  <span className="text-xs text-zinc-400 font-medium font-mono">
-                    Lead author
-                  </span>
-                </div>
-                <p className="text-sm text-zinc-400 leading-relaxed">
-                  2D-CNN and Vision Transformers for early-stage diagnosis from biomedical imaging and biomarker sequence data.
-                </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="p-4 sm:p-5 rounded-xl border border-white/10 bg-white/[0.02] flex flex-col justify-between">
+              <div className="flex items-center justify-between gap-2 mb-1.5">
+                <span className="font-mono text-[10px] uppercase tracking-wider text-zinc-400">
+                  Lead Author
+                </span>
+                <span className="flex items-center gap-1.5 font-mono text-[10px] text-zinc-400">
+                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
+                  In Progress
+                </span>
               </div>
+              <h4 className="text-sm font-semibold text-white leading-snug">
+                Deep Learning for Parkinson&apos;s Disease Diagnosis
+              </h4>
             </div>
 
-            {/* Entry 2: New JTSE Paper Addition */}
-            <div className="p-6 sm:p-7 rounded-xl border border-white/10 bg-black/40 backdrop-blur-md hover:border-white/20 transition-all flex flex-col justify-between">
-              <div>
-                <div className="flex items-center justify-end gap-2 mb-3">
-                  <span className="flex items-center gap-1.5 font-mono text-[11px]">
-                    <span className="w-1.5 h-1.5 rounded-full bg-blue-400 animate-pulse" />
-                    <span className="text-blue-400 italic [text-shadow:0_0_12px_rgba(96,165,250,0.8)]">
-                      Submitted
-                    </span>
-                  </span>
-                </div>
-                <h4 className="text-lg font-bold text-white mb-2 leading-snug">
-                  A Deep Learning Ensemble for Multi-Stage Heart Disease Prediction
-                </h4>
-                <p className="text-sm text-zinc-400 leading-relaxed">
-                  Co-author · Submitted to Journal of Transactions in Systems Engineering (JTSE).
-                </p>
+            <div className="p-4 sm:p-5 rounded-xl border border-white/10 bg-white/[0.02] flex flex-col justify-between">
+              <div className="flex items-center justify-between gap-2 mb-1.5">
+                <span className="font-mono text-[10px] uppercase tracking-wider text-zinc-400">
+                  Co-Author · JTSE
+                </span>
+                <span className="flex items-center gap-1.5 font-mono text-[10px] text-blue-400">
+                  <span className="w-1.5 h-1.5 rounded-full bg-blue-400" />
+                  Submitted
+                </span>
               </div>
-            </div>
-          </div>
-
-          {/* Lab Research Appointment Note */}
-          <div className="p-5 sm:p-6 rounded-xl border border-white/10 bg-white/[0.02] flex items-start gap-4 mt-6">
-            <div className="w-2 h-2 rounded-full bg-white mt-2 shrink-0 animate-ping" />
-            <div className="text-sm text-zinc-400 leading-relaxed">
-              <span className="text-zinc-400 font-mono text-xs uppercase tracking-wider block mb-1">
-                Research Assistant
-              </span>
-              <p className="text-white font-semibold text-base mb-1">
-                Research Assistant in Machine Learning &amp; Computational Biology
-              </p>
-              <p className="text-zinc-400 italic text-xs font-mono mb-2">
-                Vidyalankar Institute of Technology (VIT) | Under Asst. Prof. Amit Aylani | July 2025 – Present
-              </p>
-              <p className="text-zinc-300 text-sm">
-                Collaborating internationally to engineer deep learning architectures and explainable AI models for the analysis of high-dimensional clinical datasets.
-              </p>
+              <h4 className="text-sm font-semibold text-white leading-snug">
+                A Deep Learning Ensemble for Multi-Stage Heart Disease Prediction
+              </h4>
             </div>
           </div>
         </div>

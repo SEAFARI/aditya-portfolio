@@ -35,13 +35,13 @@ export const Background: React.FC = () => {
 
             <div className="mt-6 space-y-1.5 text-sm text-zinc-300">
               <p className="font-medium text-white text-base">
-                Bachelor of Technology (B.Tech) in Computer Science
+                B.Tech in Computer Science
               </p>
               <p className="text-zinc-500 font-mono text-xs">
-                July 2024 — June 2028 · Full-time Undergraduate
+                Jul. 2024 – Jun. 2028 · Full-time Undergraduate
               </p>
               <p className="text-xs text-zinc-400 pt-2 leading-relaxed">
-                Specialized in computational biology algorithms, deep learning architectures, statistical bioinformatics, and high-performance data processing pipelines.
+                Relevant Coursework: Data Structures and Algorithms (DSA), Database Management Systems (DBMS), Operating Systems, Computer Networks.
               </p>
             </div>
           </div>
@@ -62,15 +62,15 @@ export const Background: React.FC = () => {
 
             <div className="pt-1">
               <span className="inline-flex items-center px-3 py-1 text-xs border border-white/20 bg-white/5 backdrop-blur-md rounded-full text-white/80 tracking-widest uppercase font-mono italic [text-shadow:0_0_12px_rgba(255,255,255,0.6)]">
-                Highest Merit Scholarship
+                Merit Scholarship
               </span>
             </div>
           </div>
         </div>
 
         {/* Skills Card */}
-        <div className="p-8 rounded-2xl border border-white/10 bg-black/40 backdrop-blur-md space-y-6 flex flex-col justify-between hover:border-white/20 transition-all duration-300">
-          <div className="space-y-6">
+        <div className="p-8 rounded-2xl border border-white/10 bg-black/40 backdrop-blur-md space-y-5 flex flex-col justify-between hover:border-white/20 transition-all duration-300">
+          <div className="space-y-5">
             <div className="flex items-center gap-2 text-zinc-400 font-mono text-xs uppercase tracking-widest">
               <Cpu className="w-4 h-4 text-zinc-300" />
               <span>Technical Capabilities</span>
@@ -81,25 +81,34 @@ export const Background: React.FC = () => {
                 Languages
               </span>
               <p className="text-sm text-zinc-300 leading-relaxed font-mono bg-white/[0.02] p-3 rounded-lg border border-white/5">
-                Python, C, C++, MATLAB, SQL, JavaScript, HTML, CSS
+                Python, SQL, JavaScript, C++, C, HTML, CSS
               </p>
             </div>
 
             <div>
               <span className="font-mono text-xs uppercase tracking-wider text-zinc-500 block mb-2">
-                Frameworks &amp; ML
+                Databases &amp; Data
               </span>
               <p className="text-sm text-zinc-300 leading-relaxed font-mono bg-white/[0.02] p-3 rounded-lg border border-white/5">
-                PyTorch, PyTorch Geometric, TensorFlow / Keras, Scikit-learn, RDKit, Pandas, NumPy, Matplotlib, Seaborn
+                PostgreSQL (Supabase), RDBMS, SQLAlchemy, Pandas, NumPy, Matplotlib
               </p>
             </div>
 
             <div>
               <span className="font-mono text-xs uppercase tracking-wider text-zinc-500 block mb-2">
-                Infrastructure &amp; Tools
+                Machine Learning &amp; AI
               </span>
               <p className="text-sm text-zinc-300 leading-relaxed font-mono bg-white/[0.02] p-3 rounded-lg border border-white/5">
-                Docker, Git, Hugging Face, Streamlit, Flask, Linux, VS Code, Google Colab
+                PyTorch, TensorFlow / Keras, Scikit-learn, XGBoost, LangChain, Hugging Face, Groq API, SHAP, LIME
+              </p>
+            </div>
+
+            <div>
+              <span className="font-mono text-xs uppercase tracking-wider text-zinc-500 block mb-2">
+                Tools &amp; Deployment
+              </span>
+              <p className="text-sm text-zinc-300 leading-relaxed font-mono bg-white/[0.02] p-3 rounded-lg border border-white/5">
+                Git, GitHub, Docker, Linux, Streamlit, FPDF, VS Code
               </p>
             </div>
           </div>

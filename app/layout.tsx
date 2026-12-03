@@ -13,15 +13,17 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: 'Aditya Kothari — Computational Biology & Machine Learning',
+  title: 'Aditya Kothari | Software Engineering & Applied ML',
   description:
-    'Computer Science undergraduate at JECRC University, researching interpretable machine learning and deep learning models for biomedical prediction.',
+    'Aditya Kothari | Software Engineering & Applied ML — Computer Science undergraduate at JECRC University building Python backend applications, PostgreSQL databases, Dockerized deployments, and applied ML/AI systems.',
   keywords: [
     'Aditya Kothari',
-    'Computational Biology',
+    'Software Engineering',
+    'Applied ML',
+    'PostgreSQL',
+    'Python',
+    'Docker',
     'Machine Learning',
-    'Explainable AI',
-    'Bioinformatics',
     'JECRC University',
   ],
   authors: [{ name: 'Aditya Kothari' }],

@@ -10,7 +10,7 @@ export interface NavbarProps {
 
 export const Navbar: React.FC<NavbarProps> = ({
   className = '',
-  cvUrl = '/Aditya_kothari_cv.pdf',
+  cvUrl = '/Aditya_Kothari_Resume.pdf',
 }) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -29,8 +29,8 @@ export const Navbar: React.FC<NavbarProps> = ({
   }, []);
 
   const navLinks = [
-    { name: 'Research', href: '#research' },
     { name: 'Projects', href: '#projects' },
+    { name: 'Research', href: '#research' },
     { name: 'Background', href: '#background' },
     { name: 'Certifications', href: '#certifications' },
     { name: 'Contact', href: '#contact' },
@@ -76,7 +76,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           ))}
         </nav>
 
-        {/* Right Side: Two Pill-Shaped Buttons ("Get in touch" & "View CV") */}
+        {/* Right Side: Two Pill-Shaped Buttons ("Get in touch" & "View Resume") */}
         <div className="hidden sm:flex items-center gap-3 sm:gap-4">
           
           {/* Button 1: "Get in touch" with envelope icon */}
@@ -88,7 +88,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             <span>Get in touch</span>
           </a>
 
-          {/* Button 2: "View CV" with solid white background and black text */}
+          {/* Button 2: "View Resume" with solid white background and black text */}
           <a
             href={cvUrl}
             target="_blank"
@@ -96,7 +96,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             className="inline-flex items-center gap-1.5 px-4 py-2 sm:px-5 sm:py-2.5 rounded-full text-xs sm:text-sm font-semibold text-black bg-white hover:bg-zinc-200 transition-all duration-200 shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-black"
           >
             <FileText className="w-3.5 h-3.5 text-black" />
-            <span>View CV</span>
+            <span>View Resume</span>
           </a>
         </div>
 
@@ -145,7 +145,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               className="inline-flex items-center justify-center gap-2 w-full px-5 py-3 rounded-full text-sm font-semibold text-black bg-white hover:bg-zinc-200"
             >
               <FileText className="w-4 h-4 text-black" />
-              <span>View CV</span>
+              <span>View Resume</span>
             </a>
           </div>
         </div>

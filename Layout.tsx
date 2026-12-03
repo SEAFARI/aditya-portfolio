@@ -52,7 +52,7 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
       {/* -------------------------------------------------------------------- */}
       {/* 2. Top Navigation Bar                                                */}
       {/* -------------------------------------------------------------------- */}
-      <Navbar cvUrl="/Aditya_kothari_cv.pdf" />
+      <Navbar cvUrl="/Aditya_Kothari_Resume.pdf" />
 
       {/* -------------------------------------------------------------------- */}
       {/* 3. Hero Section with Centerpiece 3D Canvas Clearance                 */}
@@ -69,11 +69,11 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
       {/* -------------------------------------------------------------------- */}
       <main className="relative z-20 max-w-[1200px] mx-auto px-6 sm:px-10 md:px-14 lg:px-20 space-y-36 pb-32">
         
-        {/* Research Section (Published Papers & Works in Progress) */}
-        <Research onOpenCertificate={handleOpenCertificate} />
-
         {/* Projects Section (Featured Systems with Image Hover Zoom & Tags) */}
         <Projects />
+
+        {/* Research Section (Experience, Published Papers & Additional Manuscripts) */}
+        <Research onOpenCertificate={handleOpenCertificate} />
 
         {/* Background Section (Education, Technical Stack & Honours/Awards) */}
         <Background />
@@ -87,10 +87,10 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
             Inquiries &amp; Synergies
           </span>
           <h2 className="text-4xl sm:text-5xl font-bold tracking-tight text-white mb-6">
-            Let's talk research.
+            Let&apos;s build together.
           </h2>
           <p className="text-zinc-400 max-w-md mx-auto mb-10 text-sm sm:text-base leading-relaxed">
-            Open to computational biology research collaborations, machine learning internships, and academic dialogue.
+            Open to software engineering internships, backend &amp; database engineering, and applied ML roles.
           </p>
 
           <a
@@ -127,7 +127,7 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
           </div>
 
           <p className="font-mono text-[11px] text-zinc-600 tracking-wider">
-            © 2026 Aditya Kothari · Computational Biology &amp; Machine Learning
+            © 2026 Aditya Kothari · Software Engineering &amp; Applied ML
           </p>
         </footer>
 

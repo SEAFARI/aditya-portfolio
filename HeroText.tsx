@@ -60,7 +60,7 @@ export const HeroText: React.FC<HeroTextProps> = ({ className = '' }) => {
           to showcase the 3D rotating DNA particle system */}
       <div className="flex-1 flex flex-col md:flex-row items-start md:items-center justify-between gap-12 sm:gap-16 w-full max-w-[1700px] mx-auto">
         
-        {/* Far Left: "MACHINE LEARNING" */}
+        {/* Far Left: "SOFTWARE ENGINEERING" */}
         <motion.div
           initial="hidden"
           animate="visible"
@@ -70,18 +70,18 @@ export const HeroText: React.FC<HeroTextProps> = ({ className = '' }) => {
           <div className="flex items-center gap-2 mb-3">
             <span className="inline-block w-1.5 h-1.5 rounded-full bg-white animate-pulse" />
             <span className="font-mono text-[10px] sm:text-xs uppercase tracking-[0.3em] text-zinc-400 font-semibold">
-              Research &amp; Interpretable AI
+              Software Engineering &amp; Applied ML
             </span>
           </div>
 
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-black tracking-[-0.05em] text-white uppercase leading-[0.88] font-sans">
-            Machine
+            Software
             <br />
-            Learning
+            Engineering
           </h1>
 
-          <p className="mt-4 sm:mt-5 text-xs sm:text-sm font-normal text-zinc-400 max-w-xs leading-relaxed tracking-tight">
-            Interpretable machine learning architectures for biomedical prediction and clinical diagnostics.
+          <p className="mt-4 sm:mt-5 text-xs sm:text-sm font-normal text-zinc-400 max-w-xs sm:max-w-sm leading-relaxed tracking-tight">
+            Building backend Python applications, relational PostgreSQL systems, Dockerized deployments, and applied ML/AI workflows.
           </p>
         </motion.div>
 
@@ -97,7 +97,7 @@ export const HeroText: React.FC<HeroTextProps> = ({ className = '' }) => {
         >
           <div className="flex items-center md:justify-end gap-2 mb-3">
             <span className="font-mono text-[10px] sm:text-xs uppercase tracking-[0.3em] text-zinc-400 font-semibold">
-              Computer Science · JECRC Univ
+              CS Undergrad · JECRC Univ, Jaipur
             </span>
             <span className="hidden md:inline-block w-1.5 h-1.5 rounded-full bg-zinc-400" />
           </div>
@@ -108,8 +108,8 @@ export const HeroText: React.FC<HeroTextProps> = ({ className = '' }) => {
             Kothari
           </h2>
 
-          <p className="mt-4 sm:mt-5 text-xs sm:text-sm font-normal text-zinc-400 max-w-xs leading-relaxed tracking-tight md:ml-auto">
-            Published in ICMLDE &amp; IEEE WcCST · Focusing on explainable deep learning models.
+          <p className="mt-4 sm:mt-5 text-xs sm:text-sm font-normal text-zinc-400 max-w-xs sm:max-w-sm leading-relaxed tracking-tight md:ml-auto">
+            9.48/10.0 CGPA · Merit Scholarship · Peer-reviewed Elsevier &amp; IEEE publications in applied machine learning.
           </p>
         </motion.div>
       </div>
